@@ -1500,6 +1500,7 @@ class WinstonLutz(ResultsDataMixin[WinstonLutzResult], QuaacMixin):
     @staticmethod
     def run_demo() -> None:
         """Run the Winston-Lutz demo, which loads the demo files, prints results, and plots a summary image."""
+        print("Using Pylinac QA Automation Toolkit")
         wl = WinstonLutz.from_demo_images()
         wl.analyze(machine_scale=MachineScale.VARIAN_IEC)
         print(wl.results())
